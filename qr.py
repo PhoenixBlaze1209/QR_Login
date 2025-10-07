@@ -12,7 +12,7 @@ DB_CONFIG = {
     'host': 'localhost',
     'user': 'root',
     'password': '',
-    'db': 'clinic_qr',
+    'db': 'gratis_qr',
     'cursorclass': pymysql.cursors.DictCursor,
     'charset': 'utf8mb4'
 }
